@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'" />
+  <title>Schaltmond · Datenschutz</title>
+  <link rel="stylesheet" href="schaltmond.css" />
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://sebastianhopfauf.github.io/schaltmond/datenschutz.html"><link rel="icon" type="image/png" href="icon.png"><style>body{overflow-wrap:anywhere} img,svg{max-width:100%} a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}@media(max-width:600px){header,header nav,header nav ul,.header-inner,.topbar,.nav,.nav-links{flex-wrap:wrap!important}}</style></head>
+<body id="oben">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="wrap">
+    <a class="brand" href="index.html"><span class="badge" aria-hidden="true"></span>Schaltmond</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="support.html">Support</a>
+      <a href="datenschutz.html" aria-current="page">Datenschutz</a>
+    </nav>
+  </header>
+  <main id="inhalt" class="wrap">
+    <div class="intro">
+      <span class="eyebrow">Datenschutz · Schaltmond 1.0.1</span>
+      <h1>Welche Daten Schaltmond nutzt</h1>
+      <p>Dein iPhone und dein Mac tauschen verschlüsselte Nachrichten über einen Vermittlungsdienst aus. Damit der Dienst sie zustellen und den Zugriff prüfen kann, verarbeitet er auch technische Angaben. Dazu gehören der verwendete Übertragungsweg und die Information, ob dein Mac Ruhezustand gemeldet hat.</p>
+    </div>
+    <div class="columns">
+      <nav class="toc" aria-label="Auf dieser Seite">
+        <span class="eyebrow">Auf dieser Seite</span>
+        <a href="#kopplung">Kopplung</a>
+        <a href="#lokal">Auf deinen Geräten</a>
+        <a href="#test">Test und Kauf</a>
+        <a href="#icloud">Weckhinweise und iCloud</a>
+        <a href="#dienst">Vermittlungsdienst</a>
+        <a href="#dauer">Speicherdauer</a>
+        <a href="#loeschen">Zugriff widerrufen</a>
+        <a href="#web">Website und Kontakt</a>
+        <a href="#verantwortung">Verantwortung und Kontakt</a>
+        <a href="#rechte">Deine Rechte</a>
+      </nav>
+      <div>
+        <section id="kopplung">
+          <h2>So finden sich deine Geräte</h2>
+          <p>Du brauchst kein Schaltmond-Konto. Stattdessen erzeugt die Mac-App ein Schlüsselpaar. Aus dem öffentlichen Schlüssel errechnet sie eine feste Gerätekennung. Mit der zugehörigen Signatur weist sich der Mac beim Dienst aus. Der private Schlüssel bleibt auf dem Mac.</p>
+          <p>Die Gerätekennung ermöglicht es dem Dienst, Verbindungen desselben Mac wiederzuerkennen. Sie allein reicht nicht aus, um ihn zu steuern.</p>
+          <p>Der QR-Code enthält die Adresse des Dienstes, die Gerätekennung und ein vorübergehendes Geheimnis. Er gilt drei Minuten für eine Kopplung. Gib ihn nicht weiter. Bei der Kopplung vereinbaren die Geräte einen eigenen Schlüssel für die weitere Kommunikation. Pro Mac kann ein iPhone gekoppelt sein.</p>
+        </section>
+
+        <section id="lokal">
+          <h2>Was auf deinen Geräten passiert</h2>
+          <h3>Auf dem iPhone</h3>
+          <p>Die Vorschau „Ohne Mac ausprobieren“ simuliert Schaltvorgänge lokal. Sie greift auf keine Kopplung zu und sendet keine Befehle an den Dienst. Beim Beenden wird ihr Zustand verworfen.</p>
+          <p>Schaltmond nutzt die Kamera zum Scannen des QR-Codes. Die App verarbeitet die Bilder auf dem iPhone, speichert sie nicht und übermittelt sie nicht an den Dienst. Die Kameraberechtigung kannst du in den iOS-Einstellungen wieder entziehen.</p>
+          <p>Die Kopplungsdaten mit Schlüssel, Gerätekennung, Dienstadresse und Anzeigename liegen im gerätegebundenen Schlüsselbund. Die App synchronisiert sie nicht über iCloud. Die Statuskonsole und das abgerufene Weckprotokoll bleiben im Arbeitsspeicher.</p>
+          <p>Die geöffnete App prüft die Verfügbarkeit und Art deiner Internetverbindung, etwa WLAN oder Mobilfunk. Bei einem Wechsel oder nach einer kurzen Unterbrechung ruft sie den Status erneut ab. Dazu braucht sie keinen WLAN-Namen.</p>
+          <h3>Auf dem Mac</h3>
+          <p>Die App verwahrt den privaten Geräteschlüssel und die Kopplungsdaten getrennt im lokalen Schlüsselbund. Die Secure Enclave bindet beide Einträge an diesen Mac. Beim Widerruf kann ein leerer Platzhalter ohne Kopplungsschlüssel zurückbleiben. Einstellungen wie „Schnellwecken“ werden auf dem Mac gespeichert. Bei der Diagnose können lokale Protokolle mit Zeitstempeln und Verbindungsereignissen entstehen.</p>
+          <h3>„ChatGPT stoppen“</h3>
+          <p>Dein iPhone speichert lokal, ob es die <a href="support.html#stopp">optionale Taste</a> anzeigen soll. Erst wenn du einen Stopp bestätigst, sendet es den verschlüsselten Auftrag an den gekoppelten Mac.</p>
+          <p>Der Mac-Helfer prüft lokal die angemeldete Sitzung, die Signaturen der beteiligten Programme und die Sichtbarkeit der Schutzansicht anhand von Fensterdaten wie Position und Größe. Nach einem Stoppversuch prüft er, ob der Steuerungsdienst beendet und der Mac gesperrt ist. Er erstellt keine Bildschirmaufnahmen und liest keine Chats. Das Ergebnis geht verschlüsselt an das iPhone. Lokale Diagnoseprotokolle können Zeitpunkt, Art des Auftrags und Ergebnis enthalten.</p>
+          <h3>Weckprotokoll</h3>
+          <p>Der Mac prüft, ob zu einem sichtbaren Aufwachen ein zeitlich passender Weckauftrag aus der App vorliegt. Dazu vergleicht er unter anderem den Zeitpunkt des Auftrags, die Bildschirmaktivierung und den zuletzt vom iPhone abgerufenen Weckzeitpunkt.</p>
+          <p>Der Mac speichert für die jeweilige Kopplung die letzten zwölf bestätigten Weckvorgänge verschlüsselt. Jeder Eintrag enthält den Zeitpunkt und die Zuordnung „Über Schaltmond“ oder „Ohne App-Befehl“. Bei einem weiteren Eintrag fällt der älteste weg. Das iPhone erhält das Protokoll im verschlüsselten Status über den Vermittlungsdienst. Das funktioniert auch ohne Weckhinweise.</p>
+          <div class="accent"><p><strong>Optionales Schnellwecken</strong></p><p>Mit dieser Option können passende Netzwerkdaten den Bildschirm sichtbar einschalten, bevor der Mac den Weckbefehl entschlüsselt und geprüft hat. Das kann auch bei unerwarteten Daten passieren. Schaltmond entsperrt den Bildschirm nicht. Du kannst „Schnellwecken“ im Mac-Menü ausschalten.</p></div>
+        </section>
+
+        <section id="test">
+          <h2>Testzeit und Einmalkauf</h2>
+          <p>Apple wickelt den kostenlosen Test und die dauerhafte Freischaltung über den App Store ab. Schaltmond prüft auf dem iPhone die von Apple signierten Kaufdaten über StoreKit. Der Artikel und der bestätigte Kaufzeitpunkt bestimmen, ob die Fernsteuerung und der Live-Status verfügbar sind. Der Kaufzeitpunkt des kostenlosen Artikels gilt als Beginn des 14-tägigen Tests. Der Schaltmond-Helfer braucht für die Kopplung weder das Passwort für deinen Apple Account noch deine Zahlungsdaten.</p>
+          <p>Deine Kopplung und die Freischaltung sind getrennt. Das Entkoppeln hebt einen Kauf nicht auf.</p>
+        </section>
+
+        <section id="icloud">
+          <h2>Weckhinweise über iCloud</h2>
+          <p>Die Steuerung funktioniert ohne Weckhinweise. Erlaubst du Mitteilungen, richtet die App für die jeweilige Kopplung einen Bereich in deiner privaten iCloud-Datenbank und ein Abo für Änderungen ein. Mac und iPhone müssen dafür bei iCloud mit demselben Apple Account angemeldet sein.</p>
+          <p>Die Geräte leiten die Kennung dieses Bereichs aus dem Kopplungsschlüssel ab. Der Schlüssel selbst wird nicht in iCloud abgelegt. Für die Hinweise speichert der Mac den letzten Zeitpunkt, zu dem nach dem Ruhezustand der Bildschirm ohne erkannten Schaltmond-Weckbefehl anging. Der neue Zeitpunkt ersetzt den vorigen. Apple verwaltet zusätzlich technische Angaben zu diesem Datensatz und zur Zustellung über CloudKit und den Push-Mitteilungsdienst.</p>
+          <p>Die Mitteilung enthält einen vorgegebenen Text ohne Gerätenamen. Je nach Einstellung kann sie auf dem Sperrbildschirm erscheinen. In den iPhone-Einstellungen kannst du die Anzeige von Mitteilungen für Schaltmond abschalten. Dadurch allein werden der iCloud-Eintrag und das Abo nicht gelöscht.</p>
+          <p>Beim <a href="#loeschen">Entkoppeln</a> versuchen die Apps, den iCloud-Bereich und das Abo zu entfernen. Bei fehlender Verbindung oder gewechseltem Apple Account können sie bestehen bleiben. Bei Fragen zur Löschung wende dich an den <a href="#verantwortung">Datenschutzkontakt</a>.</p>
+          <p>Für die Weckhinweise überträgt Schaltmond nur den letzten erkannten Weckzeitpunkt ohne passenden App-Befehl in den privaten iCloud-Bereich. Das vollständige Weckprotokoll erhält das iPhone mit dem verschlüsselten Status.</p>
+        </section>
+
+        <section id="dienst">
+          <h2>Was der Dienst sehen kann</h2>
+          <p>Schaltmond verwendet Cloudflare Workers und Durable Objects. Über eine verschlüsselte Verbindung hält der Mac für seine Gerätekennung einen eigenen Kanal offen. Das iPhone erreicht den Dienst per Internet, auch im heimischen WLAN.</p>
+          <dl>
+            <dt>Verbindung und Zugriffsprüfung</dt>
+            <dd>Der Dienst verarbeitet unter anderem IP-Adresse, Zeitpunkt, Gerätekennung, öffentlichen Schlüssel, Signatur sowie abgeleitete Zugangsdaten und Prüfwerte. So kann er Geräte zuordnen und den Zugriff auf den zugehörigen Kanal prüfen.</dd>
+            <dt>Befehle und Status</dt>
+            <dd>Die Nutzdaten sind zwischen iPhone und Mac verschlüsselt. Der Dienst erkennt die verwendete Schnittstelle für Kopplung, Status, Aufwecken oder Ruhezustand. „ChatGPT stoppen“ nutzt dieselbe Schnittstelle wie der Ruhezustand. Erst der Mac unterscheidet die beiden Aufträge anhand der verschlüsselten Nachricht. Er erhält außerdem ein Kennzeichen für gemeldeten Ruhezustand und hält die letzte verschlüsselte Statusmeldung bereit.</dd>
+            <dt>Schutz vor Wiederholungen und zu vielen Anfragen</dt>
+            <dd>Dafür verarbeitet der Dienst unter anderem einmalige Zufallswerte, Auftragsnummern, Prüfsummen verschlüsselter Nachrichten und Anfragenzähler je Gerät oder IP-Adresse.</dd>
+          </dl>
+          <h3>Zwei unterschiedliche Prüfungen</h3>
+          <p>„Verbindung prüfen“ ruft mit den Zugangsdaten deines iPhones die hinterlegte Meldung ab. Der Dienst fragt den Mac dafür nicht erneut an. Auch die automatische Statusanzeige der geöffneten App nutzt diese Meldung.</p>
+          <p>„Dienst prüfen“ testet nur die Erreichbarkeit des Vermittlungsdienstes. Bei diesem Test fallen Verbindungsdaten wie die IP-Adresse an. Die App sendet dabei keine Kopplungsdaten.</p>
+        </section>
+
+        <section id="dauer">
+          <h2>Wie lange Daten verfügbar sind</h2>
+          <p><strong>Während der Verbindung</strong> bleiben der aktuelle Zugriffsprüfwert und die letzte verschlüsselte Statusmeldung mit dem Kanal verknüpft. Das gilt auch, wenn Cloudflare die Verarbeitung zwischen Anfragen pausiert (Hibernation). So lässt sich der Status abrufen, während der Mac schläft. Mit dem Ende der Verbindung entfällt diese Zuordnung. Beim erneuten Verbinden muss der Mac die gültige Kopplung wieder melden.</p>
+          <p><strong>Für den Wiederholungsschutz</strong> berücksichtigt die Software Zufallswerte beim Verbindungsaufbau für 92 Sekunden und Auftragsnummern sowie Prüfsummen für fünf Minuten. Abgelaufene Einträge werden zeitversetzt bereinigt. Diese Zeitfenster sagen nicht aus, wann alle Kopien beim Anbieter gelöscht sind.</p>
+          <p><strong>Für die verfügbare Kapazität</strong> verwaltet der Dienst die aus dem öffentlichen Geräteschlüssel abgeleitete Kennung, den Prüftermin und den Zeitpunkt der letzten gespeicherten Bestätigung. Neue Verbindungen werden zunächst nach sechs Minuten geprüft. Für gekoppelte Macs reserviert der Dienst einen Platz für bis zu 30 Tage ab der letzten gespeicherten Bestätigung. Eine erfolgreiche Kopplung oder ein beantworteter Schaltauftrag kann diese Frist erneuern. Bestätigungen innerhalb einer Stunde können zusammengefasst werden. Solange die Verbindung besteht, prüft der Dienst sie in der Regel alle 24 Stunden, auch wenn der Mac schläft. Die Prüfung sendet keinen Befehl an den Mac. Bei einer erneuten Anmeldung erfolgt die nächste Prüfung nach sechs Minuten. Ist der Mac bei Ablauf der Reservierung getrennt, wird der Eintrag bei der Prüfung entfernt. Bei technischen Fehlern sind erneute Versuche nach fünf Minuten vorgesehen. Für die Begrenzung neuer Anmeldungen nutzt der Dienst eine aus der IP-Adresse abgeleitete Prüfsumme. Sie gehört nicht zum Platzregister.</p>
+          <p><strong>Für die Zustellung</strong> wartet der Dienst auf die Antwort des Mac. Er stellt keine Aufträge in eine Warteschlange, um sie später nach einer erneuten Verbindung auszuführen.</p>
+          <p>Die Protokollierung über Workers Observability ist ausgeschaltet. Unabhängig davon kann Cloudflare Betriebsdaten verarbeiten.</p>
+          <p>Die Schlüssel der Kopplung bleiben bis zum Entfernen auf deinen Geräten. Bei einer erneuten Meldung ersetzt der Mac den letzten Weckzeitpunkt in der privaten iCloud-Datenbank. Beim Entkoppeln versucht die App, diesen Bereich zu löschen. Fehlt dabei die Verbindung, kann er bestehen bleiben. Supportanfragen bearbeiten wir per E-Mail und bewahren sie für die Bearbeitung und erforderliche Rückfragen auf. Soweit gesetzliche Aufbewahrungspflichten bestehen, gelten diese auch danach.</p>
+        </section>
+
+        <section id="loeschen">
+          <h2>Kopplung entfernen</h2>
+          <ol>
+            <li><strong>Am Mac „iPhone entkoppeln …“ wählen</strong>Damit löschst du die Kopplung und das Weckprotokoll auf dem Mac und entziehst dem bisherigen iPhone den Zugriff. Das geht auch bei Verlust des iPhones.</li>
+            <li><strong>Auf dem iPhone „Mac entkoppeln“ wählen</strong>Damit entfernst du den Schlüssel auf diesem iPhone. Führe diesen Schritt zusätzlich aus, wenn du das Gerät noch hast.</li>
+          </ol>
+          <p>Der Geräteschlüssel des Mac bleibt beim Entkoppeln bestehen. Schlüsselbundeinträge können eine Deinstallation überdauern. Entkopple die Geräte deshalb vor dem Löschen der Apps. Eine Anleitung findest du im <a href="support.html#entkoppeln">Support</a>.</p>
+        </section>
+
+        <section id="web">
+          <h2>Beim Besuch dieser Seiten</h2><p>Diese Website wird über GitHub Pages bereitgestellt. Beim Besuch verarbeitet GitHub Verbindungsdaten und protokolliert nach eigener Angabe die IP-Adresse für Sicherheitszwecke. Die sichere Bereitstellung dieser Seiten dient unserem berechtigten Interesse nach Art. 6 Abs. 1 Buchst. f DSGVO. Weitere Informationen findest du in den <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Hinweisen zu GitHub Pages</a> und der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Die externen Schaltmond-Seiten und der Download werden erst bei einem Aufruf der entsprechenden Verweise geladen.</p>
+          <p>Die Seiten laden ihr Stylesheet lokal aus demselben Verzeichnis und enthalten keine Tracking-Skripte, externen Schriften oder Eingabeformulare. Die App bindet keine Werbe- oder Tracking-Dienste ein. Beim Aufruf der externen Schaltmond-Seiten auf schaltmond.irekt.workers.dev und beim Download des Mac-Helfers verarbeitet Cloudflare technisch erforderliche Verbindungsdaten wie die IP-Adresse, den Zeitpunkt und den angeforderten Pfad. Wir verwenden auf diesen Seiten keine eigenen Analyse-Cookies.</p>
+          <p>Wenn du uns schreibst, erhalten wir deine Absenderadresse und den Inhalt deiner Nachricht, um dein Anliegen zu beantworten. Teile nur die für dein Problem nötigen Angaben mit. Entferne QR-Codes, Kopplungscodes und sonstige vertrauliche Informationen aus Screenshots.</p>
+        </section>
+
+        <section id="verantwortung">
+          <h2>Verantwortung und Kontakt</h2>
+          <p><strong>Sebastian Hopfauf</strong></p>
+          <p>Für Datenschutzanfragen erreichst du uns unter <a href="mailto:sebastian.hopfauf@icloud.com">sebastian.hopfauf@icloud.com</a>. Für technische Fragen nutze den <a href="support.html#kontakt">Support</a>.</p>
+          <h3>Zwecke und Rechtsgrundlagen</h3>
+          <p>Zur Bereitstellung der von dir angeforderten Funktionen und für die Bearbeitung vertraglicher Anfragen verarbeiten wir erforderliche Daten nach Art. 6 Abs. 1 Buchst. b DSGVO. Dem Schutz vor unbefugten Befehlen und Überlastung dient unser berechtigtes Interesse an einem sicheren und zuverlässigen Betrieb nach Art. 6 Abs. 1 Buchst. f DSGVO. Optionale Hinweise kannst du in den iPhone-Einstellungen ausschalten.</p>
+          <h3>Dienstleister und Datenübermittlung</h3>
+          <p>GitHub stellt diese Seiten über GitHub Pages bereit. Cloudflare stellt die externen Schaltmond-Seiten, den Download und den Vermittlungsdienst bereit. Apple stellt den App Store, die privaten iCloud-Funktionen, die Push-Zustellung und das E-Mail-Postfach für den Support bereit. Bei diesen Diensten können Daten außerhalb des Europäischen Wirtschaftsraums verarbeitet werden. Auskunft über die für die konkrete Verarbeitung geltenden Garantien kannst du über die Kontaktadresse anfordern.</p>
+          <p>Weitere Informationen zu den Schutzmaßnahmen findest du bei <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noreferrer">Cloudflare</a> und in der <a href="https://www.apple.com/de/legal/privacy/de-ww/" rel="noreferrer">Datenschutzrichtlinie von Apple</a>.</p>
+          <p>Für eine Auskunft, Löschung oder Fragen zu den Schutzmaßnahmen schreibe an <a href="mailto:sebastian.hopfauf@icloud.com">sebastian.hopfauf@icloud.com</a>. Sende keine Passwörter, QR-Codes oder privaten Schlüssel mit.</p>
+        </section>
+
+        <section id="rechte">
+          <h2>Deine Rechte</h2>
+          <p>Du kannst Auskunft und Berichtigung, unter den gesetzlichen Voraussetzungen auch Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen. Einer Verarbeitung aufgrund berechtigter Interessen kannst du aus Gründen deiner besonderen Situation widersprechen. Eine Einwilligung kannst du mit Wirkung für die Zukunft widerrufen. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>Schaltmond · Stand 18. Dezember 2026</span>
+    <a href="support.html">Support</a>
+    <a href="#oben">Nach oben ↑</a>
+  </footer>
+</body>
+</html>

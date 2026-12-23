@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Datenschutzerklärung für Kassnap auf iPhone und iPad sowie die zugehörige Support-Website.">
+  <meta name="theme-color" content="#000000">
+  <title>Datenschutz · Kassnap</title>
+  <link rel="canonical" href="https://sebastianhopfauf.github.io/kassnap/datenschutz.html">
+  <link rel="alternate" hreflang="en" href="https://sebastianhopfauf.github.io/kassnap/privacy.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Hauptnavigation">
+      <a class="brand" href="https://sebastianhopfauf.github.io/kassnap/"><span class="brand-mark" aria-hidden="true">⚡</span>Kassnap</a>
+      <div class="nav-links">
+        <a href="support.html">Support</a>
+        <a href="datenschutz.html" aria-current="page">Datenschutz</a>
+        <a class="language-link" href="privacy.html" lang="en" hreflang="en">English</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Stand: 10. Dezember 2026</p>
+      <h1>Datenschutzerklärung</h1>
+      <p class="lead">Kassnap speichert Solo-Daten grundsätzlich lokal. Nur wenn du eine Teamveranstaltung ausdrücklich aktivierst, werden die dafür notwendigen Daten über Apple iCloud und CloudKit zwischen den eingeladenen Geräten synchronisiert.</p>
+    </section>
+
+    <section class="privacy-summary" aria-labelledby="summary">
+      <h2 id="summary">Kurz zusammengefasst</h2>
+      <ul class="plain-list">
+        <li>Kein eigener Kassnap-Benutzeraccount und kein vom Entwickler betriebener Datenspeicher.</li>
+        <li>Keine Werbung, kein Tracking und keine eigenen Analyse-SDKs.</li>
+        <li>Solo-Veranstaltungen, Produkte und Buchungen werden lokal auf deinem iPhone oder iPad gespeichert. Für Exporte und Gerätebackups gelten die unten beschriebenen Hinweise.</li>
+        <li>Teamdaten werden nur nach ausdrücklicher Aktivierung über die private beziehungsweise geteilte iCloud-Datenbank synchronisiert.</li>
+        <li>Apple verarbeitet den kostenlosen Test, Käufe, Wiederherstellungen und Angebotscodes über StoreKit.</li>
+      </ul>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="controller">
+      <h2 id="controller">1. Verantwortlicher und Kontakt</h2>
+      <address class="provider-details">
+        <strong>Sebastian Hopfauf</strong><br>
+        E-Mail: <a href="mailto:sebastian.hopfauf@icloud.com">sebastian.hopfauf@icloud.com</a>
+      </address>
+      <p>Die Anbieterangaben sind zusätzlich im <a href="support.html#anbieterangaben">Kontaktbereich der Supportseite</a> verfügbar.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="scope">
+      <h2 id="scope">2. Geltungsbereich und Zweck</h2>
+      <p>Diese Erklärung beschreibt die Datenverarbeitung in Kassnap auf iPhone und iPad sowie auf den zugehörigen Support- und Datenschutzseiten. Kassnap ist eine Verkaufs- und Abrechnungshilfe für Veranstaltungen. Die App verarbeitet keine Kartenzahlungen und erhält keine Karten- oder Bankdaten von Gästen.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="local-data">
+      <h2 id="local-data">3. Lokale Verarbeitung auf iPhone und iPad</h2>
+      <p>Bei der Solo-Nutzung verarbeitet und speichert Kassnap die eingegebenen Daten ausschließlich im lokalen App-Bereich des verwendeten iPhones oder iPads. Dazu können gehören:</p>
+      <ul class="plain-list">
+        <li>Produktnamen, Symbole, Farben, Preise, Pfandbeträge und Sortierung,</li>
+        <li>Veranstaltungsnamen, Start- und Abschlusszeiten sowie optionale Kassenbestände,</li>
+        <li>Buchungen mit Zeit, Positionen, Mengen, Summen, Storno- und Korrekturinformationen,</li>
+        <li>die intern ausgewählte Zahlungsart wie Bar, Karte oder Sonstiges, jedoch keine Zahlungs- oder Kartendaten,</li>
+        <li>App-Einstellungen, Anzeigeoptionen und ein optionaler Kassenkraftname.</li>
+      </ul>
+      <p>Diese Daten dienen ausschließlich der von dir gewünschten Verkaufsunterstützung, Abrechnung, Wiederherstellung und Darstellung. Kassnap überträgt Solo-Kassendaten nicht an einen eigenen Server des Entwicklers.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="keychain">
+      <h2 id="keychain">4. Schlüsselbund, Testphase und Helfermodus</h2>
+      <p>Kassnap nutzt den geschützten Schlüsselbund von iOS beziehungsweise iPadOS für wenige lokale Sicherheitsmerkmale:</p>
+      <ul class="plain-list">
+        <li>Für den Helfermodus wird nur ein gesalzener kryptografischer Prüfwert der Admin-PIN gespeichert. Die PIN selbst wird nicht gespeichert.</li>
+        <li>Bei einem Update aus älteren Kassnap-Versionen kann ein bereits vorhandener lokaler Start- und Plausibilitätsstatus der Testphase für die Migration weiterverwendet werden. Bei einer Neuinstallation von Version 3 beginnt der Test ausschließlich mit einer verifizierten Apple-Transaktion; Kassnap legt dafür keinen neuen lokalen Teststart an.</li>
+      </ul>
+      <p>Schlüsselbunddaten können eine Deinstallation der App auf demselben Gerät überdauern. Die Helfer-PIN wird beim Deaktivieren des Helfermodus entfernt. Ein historischer Teststatus kann für Migration und Missbrauchsvermeidung bestehen bleiben.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="cloudkit">
+      <h2 id="cloudkit">5. Optionale Teamfreigabe über iCloud und CloudKit</h2>
+      <p>Die Teamfunktion ist freiwillig. Sie benötigt auf jedem beteiligten iPhone oder iPad einen Apple Account mit aktivem iCloud sowie zu Beginn und für den späteren Abgleich eine Internetverbindung. Der Organisator lädt weitere Teilnehmer über Apples privaten Freigabedialog ein.</p>
+      <p>Bei aktivierter Teamfreigabe verarbeitet Kassnap über Apple CloudKit insbesondere:</p>
+      <ul class="plain-list">
+        <li>den eingefrorenen Produktkatalog und Veranstaltungsdaten,</li>
+        <li>Geräteplätze, Rollen und frei vergebene Geräte- oder Kassenbezeichnungen,</li>
+        <li>die Einstellung gemeinsamer oder getrennter Bargeldladen und zugehörige Kassenwerte,</li>
+        <li>Buchungsledger, Stornos, Korrekturen, Geräteabschlüsse und Synchronisationsstatus,</li>
+        <li>technische Kennungen, Sequenzen und Prüfsummen zur Erkennung von Konflikten und Doppelbuchungen.</li>
+      </ul>
+      <p>Offline erfasste Vorgänge bleiben zunächst auf dem jeweiligen Gerät und werden nach der Wiederverbindung hochgeladen. Die Daten liegen in der privaten beziehungsweise geteilten iCloud-Datenbank der beteiligten Apple Accounts. Eingeladene Teilnehmer erhalten entsprechend der Apple-Freigabe Zugriff. Kassnap erhält weder Apple-Zugangsdaten noch iCloud-Passwörter.</p>
+      <p>Der Entwickler betreibt dafür keinen eigenen Server und greift im normalen Betrieb nicht auf diese privaten oder geteilten Kassendaten zu. Für Apples Verarbeitung gelten zusätzlich die <a href="https://www.apple.com/legal/privacy/">Datenschutzbestimmungen von Apple</a>.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="storekit">
+      <h2 id="storekit">6. Kostenloser Test, Kauf und Apple-Angebotscodes</h2>
+      <p>Der 14-Tage-Test wird als kostenloser Apple-In-App-Kauf aktiviert; das verifizierte Kaufdatum bestimmt den Beginn der einmaligen Laufzeit von 14 × 24 Stunden. Die dauerhafte Freischaltung, Kaufwiederherstellung und kostenlose lebenslange Angebotscodes werden ebenfalls über den App Store und StoreKit abgewickelt. Kassnap erhält von Apple nur die zur Prüfung der Berechtigung notwendigen Transaktions- und Produktinformationen. Zahlungsdaten, Rechnungsanschrift und das Zahlungsmittel bleiben bei Apple und werden Kassnap nicht offengelegt.</p>
+      <p>Die Berechtigung ist an den Apple Account gebunden, der den Test, Kauf oder Code einlöst. Apples Kauf- und Transaktionshistorie unterliegt den Aufbewahrungs- und Löschregeln von Apple.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="legal-bases">
+      <h2 id="legal-bases">7. Rechtsgrundlagen, Empfänger und Drittlandtransfers</h2>
+      <p>Soweit eine Verarbeitung in den Verantwortungsbereich des Entwicklers fällt, erfolgt sie zur Bereitstellung der angeforderten App-Funktionen, StoreKit-Berechtigungen und vertragsbezogenen Unterstützung auf Grundlage von Art. 6 Abs. 1 Buchst. b DSGVO. Gesetzlich erforderliche Dokumentation beruht auf Art. 6 Abs. 1 Buchst. c DSGVO. Sicherheitsmaßnahmen, Missbrauchsvermeidung, technische Website-Auslieferung und nicht vertragsbezogene Supportbearbeitung beruhen auf Art. 6 Abs. 1 Buchst. f DSGVO. Die berechtigten Interessen liegen in einem sicheren, zuverlässigen und wirtschaftlichen Betrieb von Kassnap sowie in der Abwehr von Fehl- und Mehrfachnutzung.</p>
+      <p>Empfänger oder Empfängerkategorien können sein:</p>
+      <ul class="plain-list">
+        <li>Apple und von Apple eingesetzte Dienstleister für iCloud, CloudKit, StoreKit, den App Store und iCloud Mail,</li>
+        <li>GitHub und eingesetzte Dienstleister für die technische Bereitstellung dieser statischen Website,</li>
+        <li>von dir eingeladene Teamteilnehmer innerhalb der eingerichteten CloudKit-Freigabe,</li>
+        <li>von dir selbst ausgewählte Empfänger eines Exports.</li>
+      </ul>
+      <p>Apple und GitHub können Daten auch außerhalb der EU und des EWR, insbesondere in den USA, verarbeiten. Beide Anbieter beschreiben hierfür internationale Transfermechanismen und Schutzmaßnahmen, darunter Standardvertragsklauseln; GitHub verweist zusätzlich auf das EU–US Data Privacy Framework. Einzelheiten und Möglichkeiten, Informationen zu den Garantien anzufordern, findest du in den oben verlinkten Datenschutzbestimmungen von <a href="https://www.apple.com/legal/privacy/">Apple</a> und <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="exports">
+      <h2 id="exports">8. Exporte und Datensicherungen</h2>
+      <p>Du kannst PDF-Berichte, CSV-Dateien und JSON-Datensicherungen erzeugen. Diese Dateien verlassen den geschützten App-Bereich erst, wenn du sie über Apples Teilen- oder Dateidialog speicherst oder weitergibst. Ab diesem Zeitpunkt bestimmst du selbst Ziel, Empfänger, Aufbewahrung und Löschung. Exportdateien können detaillierte Veranstaltungs- und Buchungsdaten enthalten und sollten entsprechend geschützt werden.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="retention">
+      <h2 id="retention">9. Aufbewahrung und Löschung</h2>
+      <h3>Lokale Solo-Daten</h3>
+      <p>Lokale Vorgänge und Veranstaltungen können innerhalb der App entsprechend den dort angezeigten Schutz- und Bestätigungsregeln gelöscht werden. Stornieren erhält den Prüfpfad; endgültiges Löschen entfernt ihn. Das Entfernen der App löscht ihren lokalen App-Bereich, soweit keine von dir separat erstellten Exporte oder Gerätesicherungen fortbestehen. Schlüsselbundmerkmale können wie oben beschrieben erhalten bleiben.</p>
+
+      <h3>Teamdaten</h3>
+      <p>Das lokale Archivieren einer abgeschlossenen Teamveranstaltung beendet nur die aktive Bindung auf diesem Gerät. Es löscht nicht automatisch die CloudKit-Datenbank des Organisators und entzieht anderen Teilnehmern nicht automatisch den Zugriff. Der Organisator verwaltet Teilnehmer und Freigaben über Apples Freigabedialog. CloudKit-Daten und lokale Kopien auf eingeladenen Geräten können fortbestehen, bis die Freigabe beziehungsweise iCloud-Daten über die verfügbaren Apple-Kontrollen beendet oder gelöscht und lokale App-Daten auf den Geräten entfernt werden.</p>
+
+      <h3>Käufe und Support</h3>
+      <p>StoreKit-Transaktionen verwaltet Apple. Support-E-Mails werden nur so lange aufbewahrt, wie dies zur Bearbeitung, Dokumentation notwendiger Schritte oder Erfüllung gesetzlicher Pflichten erforderlich ist.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="tracking">
+      <h2 id="tracking">10. Keine Werbung, kein Tracking und keine eigenen Analysen</h2>
+      <p>Kassnap enthält keine Werbung, keine Tracking-Technologien und keine vom Entwickler eingebundenen Analyse- oder Werbe-SDKs. Die App führt keine Nutzerprofile für Werbung oder geräteübergreifendes Tracking zusammen.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="website">
+      <h2 id="website">11. Website und E-Mail-Kontakt</h2>
+      <p>Diese statischen Seiten werden über GitHub Pages bereitgestellt. Beim technischen Abruf kann GitHub insbesondere IP-Adresse, Zeitpunkt, angeforderte Datei, Browserinformationen und Sicherheitsprotokolle verarbeiten. Die Kassnap-Seiten setzen keine eigenen Analyse-Cookies ein und laden keine Werbe- oder Tracking-Inhalte. Weitere Informationen enthält die <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+      <p>Wenn du per E-Mail Kontakt aufnimmst, werden Absenderadresse, Inhalt und technische Zustelldaten zur Bearbeitung der Anfrage verarbeitet. Die angegebene Kontaktadresse wird über Apples iCloud-Maildienst bereitgestellt.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="rights">
+      <h2 id="rights">12. Deine Rechte</h2>
+      <p>Soweit die gesetzlichen Voraussetzungen vorliegen, kannst du Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit oder Widerspruch verlangen und dich bei einer Datenschutzaufsichtsbehörde beschweren. Richte Anfragen an <a href="mailto:sebastian.hopfauf@icloud.com">sebastian.hopfauf@icloud.com</a>.</p>
+      <p>Beachte, dass der Entwickler auf rein lokale Daten und private CloudKit-Daten grundsätzlich keinen direkten Zugriff hat. Solche Daten verwaltest du in der App, auf den beteiligten Geräten und über die verfügbaren Apple-/iCloud-Kontrollen.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="provision">
+      <h2 id="provision">13. Bereitstellung von Daten und automatisierte Entscheidungen</h2>
+      <p>Die Eingabe von Produkt-, Veranstaltungs- und Buchungsdaten ist freiwillig, für die jeweils gewünschte App-Funktion aber erforderlich. Ein Apple Account mit aktivem iCloud ist nur für die Teamfunktion und den von Apple verwalteten Erwerb beziehungsweise die Wiederherstellung erforderlich. Eine Supportanfrage ist freiwillig; ohne Kontaktdaten kann sie nicht beantwortet werden.</p>
+      <p>Kassnap trifft keine ausschließlich automatisierten Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung und führt kein Profiling im Sinne von Art. 22 DSGVO durch.</p>
+    </section>
+
+    <section class="privacy-section" aria-labelledby="changes">
+      <h2 id="changes">14. Änderungen dieser Erklärung</h2>
+      <p>Diese Erklärung wird angepasst, wenn sich Funktionen, Datenflüsse oder rechtliche Anforderungen ändern. Das oben genannte Datum kennzeichnet die aktuelle Fassung.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sebastian Hopfauf · Kassnap</span>
+      <div class="footer-links">
+        <a href="support.html">Support</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="https://apps.apple.com/de/app/kassnap/id6795122417">App Store</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
